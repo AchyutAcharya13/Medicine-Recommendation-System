@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/logs/
+
+# Secrets
+.env
+backend/.env
+
+# Temporary files
+output.txt
+tmp_debug.py
+
+# Node
+node_modules/
+frontend/node_modules/

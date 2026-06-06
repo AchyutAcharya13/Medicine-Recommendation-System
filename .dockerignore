@@ -1,0 +1,26 @@
+# Ignore Python virtual environments
+.venv
+venv
+backend/venv
+backend/.venv
+
+# Ignore Node modules and build artifacts
+node_modules
+frontend/node_modules
+frontend/build
+
+# Ignore version control
+.git
+.gitignore
+
+# Ignore environment/config files
+.env
+backend/.env
+
+# Ignore logs and temporary files
+*.log
+*.pyc
+__pycache__
+
+# Ignore docker build config directories that aren't needed
+docker/

@@ -1,0 +1,149 @@
+{
+  "symptom_disease_map": {
+    "fever": ["Common Cold", "Influenza", "COVID-19", "Infection"],
+    "cough": ["Common Cold", "Influenza", "Bronchitis", "Pneumonia"],
+    "headache": ["Migraine", "Tension Headache", "Sinusitis", "Flu"],
+    "sore throat": ["Strep Throat", "Common Cold", "Pharyngitis"],
+    "runny nose": ["Common Cold", "Allergies", "Sinusitis"],
+    "fatigue": ["Anemia", "Hypothyroidism", "Depression", "Sleep Disorder"],
+    "nausea": ["Gastroenteritis", "Migraines", "Pregnancy", "Food Poisoning"],
+    "diarrhea": ["Gastroenteritis", "IBS", "Lactose Intolerance", "Food Poisoning"],
+    "abdominal pain": ["Appendicitis", "Ulcer", "IBS", "Gastroenteritis"],
+    "muscle pain": ["Fibromyalgia", "Flu", "Overexertion", "Lupus"]
+  },
+  "disease_medicine_map": {
+    "Common Cold": ["Ibuprofen", "Acetaminophen", "Diphenhydramine", "Decongestants"],
+    "Influenza": ["Oseltamivir", "Zanamivir", "Acetaminophen", "Ibuprofen"],
+    "COVID-19": ["Paxlovid", "Remdesivir", "Acetaminophen", "Ibuprofen"],
+    "Headache": ["Ibuprofen", "Acetaminophen", "Aspirin", "Sumatriptan"],
+    "Sore Throat": ["Ibuprofen", "Acetaminophen", "Lozenges", "Antibiotics (if strep)"],
+    "Gastroenteritis": ["Ondansetron", "Loperamide", "Electrolyte Solutions", "Antibiotics (if bacterial)"],
+    "Migraine": ["Sumatriptan", "Ibuprofen", "Naproxen", "Topiramate"],
+    "Fever": ["Acetaminophen", "Ibuprofen", "Aspirin"],
+    "Dry Cough": ["Dextromethorphan", "Codeine", "Guaifenesin"],
+    "Productive Cough": ["Guaifenesin", "Antibiotics (if bacterial)"]
+  },
+  "drug_interactions": {
+    "ibuprofen": ["Aspirin", "Warfarin", "Methotrexate", "Lithium"],
+    "acetaminophen": ["Alcohol", "Warfarin"],
+    "aspirin": ["Ibuprofen", "Clopidogrel", "Warfarin"],
+    "metformin": ["Contrast dye", "Alcohol"],
+    "warfarin": ["NSAIDs", "Aspirin", "Antibiotics", "Antifungals"]
+  },
+  "medicine_info": [
+    {
+      "name": "Ibuprofen",
+      "generic_name": "Ibuprofen",
+      "type": "NSAID",
+      "otc": true,
+      "common_dosage": "200-400 mg",
+      "frequency": "Every 6-8 hours",
+      "max_daily_dose": "1200 mg OTC / 3200 mg Rx",
+      "side_effects": ["Stomach upset", "Headache", "Dizziness"],
+      "contraindications": ["Ulcers", "Kidney disease", "Heart disease"],
+      "effectiveness": 0.85
+    },
+    {
+      "name": "Acetaminophen",
+      "generic_name": "Acetaminophen",
+      "type": "Analgesic",
+      "otc": true,
+      "common_dosage": "325-650 mg",
+      "frequency": "Every 4-6 hours",
+      "max_daily_dose": "4000 mg",
+      "side_effects": ["Rare side effects", "Liver damage at high doses"],
+      "contraindications": ["Liver disease", "Alcohol abuse"],
+      "effectiveness": 0.80
+    },
+    {
+      "name": "Amoxicillin",
+      "generic_name": "Amoxicillin",
+      "type": "Antibiotic (Penicillin)",
+      "otc": false,
+      "common_dosage": "500 mg",
+      "frequency": "Three times daily",
+      "max_daily_dose": "1500 mg",
+      "side_effects": ["Allergic reactions", "Diarrhea", "Nausea"],
+      "contraindications": ["Penicillin allergy"],
+      "effectiveness": 0.90
+    },
+    {
+      "name": "Azithromycin",
+      "generic_name": "Azithromycin",
+      "type": "Antibiotic (Macrolide)",
+      "otc": false,
+      "common_dosage": "500 mg",
+      "frequency": "Once daily",
+      "max_daily_dose": "500 mg",
+      "side_effects": ["Nausea", "Diarrhea", "Abdominal pain"],
+      "contraindications": ["Macrolide allergy", "Liver disease"],
+      "effectiveness": 0.85
+    },
+    {
+      "name": "Omeprazole",
+      "generic_name": "Omeprazole",
+      "type": "Proton Pump Inhibitor",
+      "otc": true,
+      "common_dosage": "20 mg",
+      "frequency": "Once daily",
+      "max_daily_dose": "40 mg",
+      "side_effects": ["Headache", "Diarrhea", "Nausea"],
+      "contraindications": ["Clopidogrel interaction"],
+      "effectiveness": 0.88
+    },
+    {
+      "name": "Loratadine",
+      "generic_name": "Loratadine",
+      "type": "Antihistamine",
+      "otc": true,
+      "common_dosage": "10 mg",
+      "frequency": "Once daily",
+      "max_daily_dose": "10 mg",
+      "side_effects": ["Drowsiness (rare)", "Headache"],
+      "contraindications": [],
+      "effectiveness": 0.82
+    }
+  ],
+  "disease_info": [
+    {
+      "name": "Common Cold",
+      "description": "Viral infection of upper respiratory tract",
+      "typical_symptoms": ["Runny nose", "Cough", "Sore throat", "Sneezing"],
+      "typical_duration": "7-10 days",
+      "severity": "Low",
+      "requires_antibiotics": false
+    },
+    {
+      "name": "Influenza (Flu)",
+      "description": "Viral infection caused by influenza virus",
+      "typical_symptoms": ["High fever", "Muscle aches", "Cough", "Fatigue"],
+      "typical_duration": "1-2 weeks",
+      "severity": "Medium",
+      "requires_antibiotics": false
+    },
+    {
+      "name": "Strep Throat",
+      "description": "Bacterial throat infection caused by Group A Streptococcus",
+      "typical_symptoms": ["Sore throat", "Fever", "Difficulty swallowing"],
+      "typical_duration": "3-7 days with treatment",
+      "severity": "Medium",
+      "requires_antibiotics": true
+    },
+    {
+      "name": "Gastroenteritis",
+      "description": "Inflammation of stomach and intestines",
+      "typical_symptoms": ["Nausea", "Vomiting", "Diarrhea", "Abdominal pain"],
+      "typical_duration": "1-3 days",
+      "severity": "Low to Medium",
+      "requires_antibiotics": false
+    },
+    {
+      "name": "Migraine",
+      "description": "Severe neurological condition with intense headaches",
+      "typical_symptoms": ["Severe headache", "Nausea", "Light sensitivity"],
+      "typical_duration": "4-72 hours per episode",
+      "severity": "Medium",
+      "requires_antibiotics": false
+    }
+  ]
+}
